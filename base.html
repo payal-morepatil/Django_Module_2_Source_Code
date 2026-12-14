@@ -1,0 +1,16 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Employee System{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'employees/style.css' %}">
+    <script src="{% static 'employees/app.js' %}" defer></script>
+</head>
+<body>
+    {% include 'employees/navbar.html' %}
+    <main>{% block content %}{% endblock %}</main>
+    <footer>Tech Amplifiers | Django Module 2</footer>
+</body>
+</html>

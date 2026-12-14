@@ -1,0 +1,10 @@
+{% extends 'employees/base.html' %}
+{% block title %}Employee Details{% endblock %}
+{% block content %}
+<h1>{{ employee.name }}</h1>
+<p>ID: {{ employee.id }}</p>
+<p>Department: {{ employee.department }}</p>
+<p>Salary: {{ employee.salary|floatformat:2 }}</p>
+<p>Status: {% if employee.active %}Active{% else %}Inactive{% endif %}</p>
+<a href="{% url 'home' %}">Back to dashboard</a>
+{% endblock %}

@@ -1,0 +1,24 @@
+{% extends 'employees/base.html' %}
+{% block title %}{{ title }}{% endblock %}
+{% block content %}
+<h1>{{ title }}</h1>
+<p>Total employees: {{ employees|length }}</p>
+<button id="welcome">Welcome</button>
+<p id="message" aria-live="polite"></p>
+<table>
+    <thead><tr><th>ID</th><th>Name</th><th>Department</th><th>Salary</th><th>Status</th></tr></thead>
+    <tbody>
+    {% for employee in employees %}
+    <tr>
+        <td>{{ employee.id }}</td>
+        <td><a href="{% url 'employee_details' employee.id %}">{{ employee.name|title }}</a></td>
+        <td>{{ employee.department }}</td>
+        <td>{{ employee.salary|floatformat:2 }}</td>
+        <td>{% if employee.active %}Active{% else %}Inactive{% endif %}</td>
+    </tr>
+    {% empty %}
+    <tr><td colspan="5">No employees found.</td></tr>
+    {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

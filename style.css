@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; margin: 0; background: #f3f6f5; color: #18352d; }
+nav { display: flex; align-items: center; gap: 20px; padding: 16px; background: #145b45; }
+nav a { color: white; text-decoration: none; }
+main { max-width: 1000px; margin: 30px auto; padding: 20px; background: white; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 12px; border: 1px solid #d4ded9; text-align: left; }
+th { background: #e0eee7; }
+button { padding: 8px 16px; cursor: pointer; }
+footer { text-align: center; padding: 20px; }
